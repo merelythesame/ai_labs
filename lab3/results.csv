@@ -1,0 +1,3 @@
+model,first_val_loss,best_val_loss,best_iter
+mini_gpt_base,7.040929794311523,3.3521740436553955,3999
+mini_gpt_expanded_context,8.767596244812012,4.007512092590332,7999
